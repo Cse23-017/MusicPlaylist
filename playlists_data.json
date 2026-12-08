@@ -1,0 +1,50 @@
+{
+  "user123": {
+    "Fire!!!": [
+      {
+        "title": "Best Friend",
+        "artist": "Sun-El Musician",
+        "genre": "Afro-pop"
+      },
+      {
+        "title": "Ixesha",
+        "artist": "Kelvin Momo",
+        "genre": "Afro House"
+      },
+      {
+        "title": "Lerato",
+        "artist": "Marcus Harvey",
+        "genre": "R&B"
+      },
+      {
+        "title": "Lerato",
+        "artist": "Marcus Harvey",
+        "genre": "R&B"
+      },
+      {
+        "title": "Tadow",
+        "artist": "FKJ",
+        "genre": "House"
+      }
+    ]
+  },
+  "User123": {
+    "Tuff!!": [
+      {
+        "title": "Best Friend",
+        "artist": "Sun-El Musician",
+        "genre": "Afro-pop"
+      },
+      {
+        "title": "Ixesha",
+        "artist": "Kelvin Momo",
+        "genre": "Afro House"
+      },
+      {
+        "title": "Ixesha",
+        "artist": "Kelvin Momo",
+        "genre": "Afro House"
+      }
+    ]
+  }
+}
