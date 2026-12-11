@@ -1,11 +1,8 @@
 """
 auth.py - Authentication for the Music Playlist Sorter.
 
-Two pre-created users log in with a username and password.
 - Passwords are hidden while typing (getpass).
 - Passwords are stored as SHA-256 hashes, not as plain text.
-- Each user gets 3 tries. After 3 wrong tries, THAT user is locked out
-  for 5 minutes (other users can still log in).
 """
 
 import getpass
@@ -17,14 +14,9 @@ LOCKOUT_SECONDS = 5 * 60    # lockout length: 5 minutes
 
 
 def hash_password(password):
-    """
-    Turn a password into a SHA-256 hash.
-
-    Parameters:
-        password (str): the plain-text password.
-    Returns:
-        str: the hash as a 64-character hexadecimal string.
-    """
+    
+    #Turn a password into a SHA-256 hash.
+    
     return hashlib.sha256(password.encode("utf-8")).hexdigest()
 
 
@@ -45,14 +37,8 @@ def reset_state():
 
 
 def is_locked(username):
-    """
-    Check whether a user is currently locked out.
+    """Check whether a user is currently locked out."""
 
-    Parameters:
-        username (str): the username to check.
-    Returns:
-        bool: True if the lockout is still running, otherwise False.
-    """
     until = _locked_until.get(username)
     if until is None:
         return False
@@ -63,45 +49,20 @@ def is_locked(username):
 
 
 def seconds_left(username):
-    """
-    Return how many whole seconds are left in a user's lockout.
-
-    Parameters:
-        username (str): the username to check.
-    Returns:
-        int: seconds remaining, or 0 if the user is not locked out.
-    """
+    """Return how many whole seconds are left in a user's lockout."""
     if not is_locked(username):
         return 0
     return max(0, int(_locked_until[username] - time.time()))
 
 
 def lockout_message(username):
-    """
-    Build the message shown to a locked-out user.
 
-    Parameters:
-        username (str): the locked-out username.
-    Returns:
-        str: a message with the time left, e.g. 'Try again in 4m 59s.'
-    """
     minutes, seconds = divmod(seconds_left(username), 60)
     return f"Too many failed attempts. Try again in {minutes}m {seconds}s."
 
 
 def attempt_login(username, password):
-    """
-    Try to log in once and update the attempt counter.
-
-    Parameters:
-        username (str): the username entered.
-        password (str): the plain-text password entered.
-    Returns:
-        tuple: (status, message) where status is one of
-            "ok"     - login worked,
-            "fail"   - wrong details, the user can try again,
-            "locked" - the user is (now) locked out.
-    """
+    """Try to log in once and update the attempt counter."""
     # A locked-out user cannot try at all
     if is_locked(username):
         return "locked", lockout_message(username)

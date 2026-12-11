@@ -29,21 +29,41 @@
     ]
   },
   "User123": {
-    "Tuff!!": [
+    "Fire songs": [
       {
         "title": "Best Friend",
         "artist": "Sun-El Musician",
         "genre": "Afro-pop"
       },
       {
-        "title": "Ixesha",
-        "artist": "Kelvin Momo",
-        "genre": "Afro House"
+        "title": "Different Species",
+        "artist": "Offset",
+        "genre": "Hip-Hop"
       },
       {
-        "title": "Ixesha",
-        "artist": "Kelvin Momo",
-        "genre": "Afro House"
+        "title": "Lerato",
+        "artist": "Marcus Harvey",
+        "genre": "R&B"
+      },
+      {
+        "title": "Matlharetlhare",
+        "artist": "Dramaboi",
+        "genre": "Motswako"
+      },
+      {
+        "title": "Sala Kanje",
+        "artist": "LaCabra",
+        "genre": "Hip-Hop"
+      },
+      {
+        "title": "Who am i",
+        "artist": "Me",
+        "genre": "House"
+      },
+      {
+        "title": "Yizo Yizo",
+        "artist": "Jack Diasoh",
+        "genre": "Hip-Hop"
       }
     ]
   }

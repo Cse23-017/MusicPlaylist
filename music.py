@@ -1,11 +1,5 @@
-"""
-music.py - The music library for the Music Playlist Sorter.
 
-The library is a pre-made list of songs. Each song is a dictionary
-with a title, artist (singer) and genre.
-"""
 
-# Pre-made music library
 MUSIC_LIBRARY = [
     {"title": "My Life", "artist": "Loatinover Pounds", "genre": "Hip-Hop"},
     {"title": "Different Species", "artist": "Offset", "genre": "Hip-Hop"},

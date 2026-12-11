@@ -1,12 +1,10 @@
 """
-playlist.py - Playlists for the Music Playlist Sorter.
 
 Playlist (class)   - one playlist: its songs and the actions on them.
 Functions          - work on a user's playlists, which are held in a
                      dictionary: {playlist name: Playlist}.
 
 Songs are dictionaries: {"title": ..., "artist": ..., "genre": ...}.
-Nothing in this file prints or asks for input, so it can be tested directly.
 """
 
 import json
@@ -36,12 +34,12 @@ def song_text(song):
     Parameters:
         song (dict): a song dictionary.
     Returns:
-        str: e.g. 'Water - Tyla [Amapiano]'.
+        str:
     """
     return f"{song['title']} - {song['artist']} [{song['genre']}]"
 
 
-# ---------- The Playlist class ----------
+# --- The Playlist class ---
 
 class Playlist:
     """A named list of songs that is always kept sorted A-Z by title."""
@@ -63,7 +61,7 @@ class Playlist:
         return len(self.songs)
 
     def sort(self):
-        """Sort the songs by title in ascending (A-Z) order."""
+        """Sort the songs by title(name) in ascending (A-Z) order."""
         self.songs.sort(key=lambda song: song["title"].lower())
 
     def add_song(self, song):
@@ -173,7 +171,7 @@ class Playlist:
         return [dict(song) for song in self.songs]
 
 
-# ---------- Functions that work on a user's playlists ----------
+# --- Functions that work on a user's playlists ---
 
 def get_sorted_names(user_playlists):
     """
